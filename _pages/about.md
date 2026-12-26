@@ -7,7 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-Hello 👋 I’m Hobin, a second-year Ph.D. student at CMU, where I am fortunate to be co-advised by Professor [Lujo Bauer](https://users.ece.cmu.edu/~lbauer/) and Professor [Nicolas Christin](https://www.andrew.cmu.edu/user/nicolasc/). My research focuses on how to evaluate AI behavior in security and privacy contexts. I have been analyzing LLM responses, and I am becoming increasingly interested in the behavior of AI agents. By understanding and evaluating AI, I hope to contribute to its safe and responsible use and development.
+Hello 👋 I’m Hobin, a second-year Ph.D. student at CMU, where I am fortunate to be co-advised by Professor [Lujo Bauer](https://users.ece.cmu.edu/~lbauer/) and Professor [Nicolas Christin](https://www.andrew.cmu.edu/user/nicolasc/).
+
+My research focuses on how to evaluate AI behavior in security and privacy contexts. I have been analyzing LLM responses, and I am becoming increasingly interested in the behavior of AI agents. By understanding and evaluating AI, I hope to contribute to its safe and responsible use and development.
 
 Before starting my Ph.D., I was working on network security under the supervision of Professor [Min Suk Kang](https://netsp.kaist.ac.kr/min-suk-kang) at KAIST.
 
